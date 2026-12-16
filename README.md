@@ -62,14 +62,6 @@ The second day focused on understanding the Application Binary Interface (ABI) a
 
 ---
 
-## Complete Workshop Report
-
-All workshop documentation, practical screenshots, and supporting materials are organized in the Documentation folder.
-
-Workshop Documentation: "View Documentation" (./Documentation/)
-
----
-
 ## Learning Outcomes
 
 - Understanding the fundamentals of RISC-V ISA.
