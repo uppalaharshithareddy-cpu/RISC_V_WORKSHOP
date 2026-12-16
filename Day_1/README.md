@@ -102,14 +102,13 @@ Spike Debugging
 
 ---
 
-### Signed and Unsigned Integers
+## Signed and Unsigned Integers
 
-Integer data types represent positive and negative numbers using different binary representations.
+| Type | Minimum | Maximum |
+|:---|---:|---:|
+| Signed 32-bit | -2147483648 | 2147483647 |
+| Unsigned 32-bit | 0 | 4294967295 |
+| Signed 64-bit | -9223372036854775808 | 9223372036854775807 |
+| Unsigned 64-bit | 0 | 18446744073709551615 |
 
-Type| Minimum| Maximum
-Signed 32-bit| -2147483648| 2147483647
-Unsigned 32-bit| 0| 4294967295
-Signed 64-bit| -9223372036854775808| 9223372036854775807
-Unsigned 64-bit| 0| 18446744073709551615
-
-Note: Signed integers use Two's Complement representation.
+> **Note:** Signed integers use Two's Complement representation.
