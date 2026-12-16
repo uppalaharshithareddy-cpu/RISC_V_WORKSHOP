@@ -1,6 +1,6 @@
-### RISC-V WORKSHOP
+## RISC-V WORKSHOP
 
-## Anurag Institute Chip Design Program
+### Anurag Institute Chip Design Program
 
  Participant: U. Harshitha
 
