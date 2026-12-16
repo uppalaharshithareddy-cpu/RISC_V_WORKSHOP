@@ -1,8 +1,8 @@
-Day 1 - Introduction to RISC-V ISA
+## Day 1 - Introduction to RISC-V ISA
 
 ---
 
-Objectives
+### Objectives
 
 - Understand RISC-V architecture.
 - Compile C programs using Native GCC.
@@ -12,7 +12,7 @@ Objectives
 
 ---
 
-1. Native GCC Compilation
+### 1. Native GCC Compilation
 
 The C program calculates the sum of numbers from 1 to 9.
 
@@ -24,7 +24,7 @@ The program is compiled and executed using the Native GCC compiler.
 
 ---
 
-2. RISC-V Spike Simulation
+### 2. RISC-V Spike Simulation
 
 The program is compiled for the RISC-V architecture and executed using the Spike ISA simulator.
 
@@ -35,7 +35,7 @@ Spike Simulation
 
 ---
 
-3. Assembly Instructions
+### 3. Assembly Instructions
 
 RISC-V machine instructions are examined using the "objdump" tool.
 
@@ -45,7 +45,7 @@ Assembly Instruction Analysis
 
 ---
 
-4. Integer Number Representation
+### 4. Integer Number Representation
 
 Signed and unsigned 64-bit integer ranges are explored to understand number representation in computer systems.
 
@@ -55,17 +55,17 @@ Integer Representation
 
 ---
 
-Conclusion
+### Conclusion
 
 Day 1 covers native compilation, RISC-V cross-compilation, instruction analysis, and ISA simulation. These practical exercises provide a foundation for understanding RISC-V architecture and its instruction set.
 
 ---
 
-RISC-V Instruction Set Architecture
+## RISC-V Instruction Set Architecture
 
 RISC-V is an open-standard Instruction Set Architecture (ISA) based on Reduced Instruction Set Computer (RISC) principles.
 
-Instruction Formats
+### Instruction Formats
 
 - R-type: Register operations.
 - I-type: Immediate and load operations.
@@ -76,17 +76,17 @@ Instruction Formats
 
 ---
 
-GNU Compiler Toolchain
+## GNU Compiler Toolchain
 
 The GNU Compiler Toolchain converts C source code into an executable program through different compilation stages.
 
-Compilation Flow:
+### Compilation Flow:
 
 C Source → Preprocessing → Compilation → Assembly → Linking → Executable
 
 ---
 
-Spike Debugging
+## Spike Debugging
 
 Spike is a RISC-V ISA simulator used to execute and debug RISC-V programs.
 
@@ -102,7 +102,7 @@ Spike Debugging
 
 ---
 
-Signed and Unsigned Integers
+### Signed and Unsigned Integers
 
 Integer data types represent positive and negative numbers using different binary representations.
 
