@@ -2,8 +2,6 @@
 
 ### Anurag Institute Chip Design Program
 
- Participant: U. Harshitha
-
 
 ---
 
