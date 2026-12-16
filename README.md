@@ -4,11 +4,6 @@
 
  Participant: U. Harshitha
 
-Roll Number: 25EG504F11
-
-Institution: Anurag University
-
-Department: Electronics and Communication Engineering
 
 ---
 
